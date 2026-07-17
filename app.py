@@ -17,7 +17,7 @@ if "hasil" not in st.session_state:
 menu=st.sidebar.radio("📋 Menu",["🏠 Home","📚 Edukasi","📝 Self Check","📊 Dashboard","👨 About"])
 
 if menu=="🏠 Home":
-    st.title("🧠 MindCare Dashboard")
+    st.title("🧠 Hallo pacar Jhodi")
     st.subheader("Healthy Mind • Healthy Life")
     try:
         st.image("mental.jpg",use_container_width=True)
